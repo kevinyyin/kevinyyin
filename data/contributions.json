@@ -1,22 +1,22 @@
 {
   "username": "kevinyyin",
-  "generated_at": "2026-11-29T15:29:11Z",
+  "generated_at": "2026-11-30T19:04:17Z",
   "range": {
     "start": "2025-11-30",
+    "end": "2026-11-30"
+  },
+  "total_contributions": 1628,
+  "active_days": 85,
+  "avg_per_active_day": 19.2,
+  "current_streak": {
+    "length": 46,
+    "start": "2026-10-15",
     "end": "2026-11-29"
   },
-  "total_contributions": 1627,
-  "active_days": 84,
-  "avg_per_active_day": 19.4,
-  "current_streak": {
-    "length": 45,
-    "start": "2026-10-15",
-    "end": "2026-11-28"
-  },
   "longest_streak": {
-    "length": 45,
+    "length": 46,
     "start": "2026-10-15",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-11-14",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 567
+      "total": 568
     }
   ],
   "days": [
@@ -1899,6 +1899,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": 0
     }
