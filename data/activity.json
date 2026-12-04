@@ -1,10 +1,10 @@
 {
  "username": "kevinyyin",
- "fetched_at": "2026-12-03T07:07:47Z",
+ "fetched_at": "2026-12-04T14:45:56Z",
  "window_days": 30,
  "totals": {
   "repos": 7,
-  "commits": 341
+  "commits": 339
  },
  "repos": [
   {
@@ -50,27 +50,6 @@
    ]
   },
   {
-   "name": "lingual",
-   "url": "https://github.com/kevinyyin/lingual",
-   "description": "Two-way ASL translator and ASL course with a signing 3D avatar; runs in the browser or on an iPad in a plush toy.",
-   "language": "Python",
-   "commits": 3,
-   "merged": 1,
-   "last_active": "2026-11-25",
-   "highlights": [
-    {
-     "kind": "merged",
-     "title": "README: demo links, team and role up top",
-     "date": "2026-11-25"
-    },
-    {
-     "kind": "commit",
-     "title": "README: add demo links, team and role, headline results (#3)",
-     "date": "2026-11-25"
-    }
-   ]
-  },
-  {
    "name": "healthtracker",
    "url": "https://github.com/kevinyyin/healthtracker",
    "description": "Personal health dashboard that computes recovery, strain, sleep and VO2max scores from Google Health API data.",
@@ -87,6 +66,27 @@
     {
      "kind": "commit",
      "title": "README: add demo links, team and role, headline results (#1)",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "name": "lingual",
+   "url": "https://github.com/kevinyyin/lingual",
+   "description": "Two-way ASL translator and ASL course with a signing 3D avatar; runs in the browser or on an iPad in a plush toy.",
+   "language": "Python",
+   "commits": 1,
+   "merged": 1,
+   "last_active": "2026-11-25",
+   "highlights": [
+    {
+     "kind": "merged",
+     "title": "README: demo links, team and role up top",
+     "date": "2026-11-25"
+    },
+    {
+     "kind": "commit",
+     "title": "README: add demo links, team and role, headline results (#3)",
      "date": "2026-11-25"
     }
    ]
