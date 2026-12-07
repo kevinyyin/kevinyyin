@@ -1,10 +1,10 @@
 {
  "username": "kevinyyin",
- "fetched_at": "2026-12-06T15:36:36Z",
+ "fetched_at": "2026-12-07T19:09:59Z",
  "window_days": 30,
  "totals": {
   "repos": 7,
-  "commits": 339
+  "commits": 328
  },
  "repos": [
   {
@@ -138,7 +138,7 @@
    "url": "https://github.com/kevinyyin/ackygym",
    "description": "Mobile-first gym tracker for a household or small group: sets, routines, PRs, streaks and body weight. React + Supabase.",
    "language": "JavaScript",
-   "commits": 12,
+   "commits": 1,
    "merged": 0,
    "last_active": "2026-11-21",
    "highlights": [
@@ -146,11 +146,6 @@
      "kind": "commit",
      "title": "Close photo-unshare bypass, anon water_logs read and set workout hijack in RLS",
      "date": "2026-11-21"
-    },
-    {
-     "kind": "commit",
-     "title": "Draw under the iOS status bar instead of a white bar",
-     "date": "2026-11-07"
     }
    ]
   }
