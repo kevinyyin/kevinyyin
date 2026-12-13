@@ -1,10 +1,10 @@
 {
  "username": "kevinyyin",
- "fetched_at": "2026-12-12T22:03:54Z",
+ "fetched_at": "2026-12-13T21:26:38Z",
  "window_days": 30,
  "totals": {
   "repos": 7,
-  "commits": 328
+  "commits": 282
  },
  "repos": [
   {
@@ -117,7 +117,7 @@
    "url": "https://github.com/kevinyyin/struum",
    "description": null,
    "language": "JavaScript",
-   "commits": 57,
+   "commits": 11,
    "merged": 1,
    "last_active": "2026-11-21",
    "highlights": [
