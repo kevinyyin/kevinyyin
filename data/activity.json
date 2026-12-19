@@ -1,10 +1,10 @@
 {
  "username": "kevinyyin",
- "fetched_at": "2026-12-18T12:37:54Z",
+ "fetched_at": "2026-12-19T11:58:01Z",
  "window_days": 30,
  "totals": {
   "repos": 7,
-  "commits": 51
+  "commits": 48
  },
  "repos": [
   {
@@ -117,18 +117,18 @@
    "url": "https://github.com/kevinyyin/struum",
    "description": null,
    "language": "JavaScript",
-   "commits": 6,
-   "merged": 1,
+   "commits": 3,
+   "merged": 0,
    "last_active": "2026-11-21",
    "highlights": [
     {
-     "kind": "merged",
-     "title": "Phone home screen: artists, playlists, continue playing, floating bottom bar",
-     "date": "2026-11-19"
+     "kind": "commit",
+     "title": "fix: a failed read can't wipe playlists, and other sites can't use the local server",
+     "date": "2026-11-21"
     },
     {
      "kind": "commit",
-     "title": "fix: a failed read can't wipe playlists, and other sites can't use the local server",
+     "title": "fix: count each login attempt before checking it, so parallel guesses can't skip the lockout",
      "date": "2026-11-21"
     }
    ]
