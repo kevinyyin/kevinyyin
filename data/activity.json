@@ -1,18 +1,39 @@
 {
  "username": "kevinyyin",
- "fetched_at": "2026-12-21T15:05:53Z",
+ "fetched_at": "2026-12-22T13:55:18Z",
  "window_days": 30,
  "totals": {
   "repos": 6,
-  "commits": 45
+  "commits": 7
  },
  "repos": [
   {
-   "name": "Witness",
-   "url": "https://github.com/kevinyyin/Witness",
-   "description": "a pipeline that flags fake war footage and geolocates real clips using video and audio, so humans can review without burden or wasted time",
-   "language": "Python",
-   "commits": 40,
+   "name": "ackygym",
+   "url": "https://github.com/kevinyyin/ackygym",
+   "description": "Mobile-first gym tracker for a household or small group: sets, routines, PRs, streaks and body weight. React + Supabase.",
+   "language": "JavaScript",
+   "commits": 2,
+   "merged": 0,
+   "last_active": "2026-12-22",
+   "highlights": [
+    {
+     "kind": "commit",
+     "title": "Give the Train page more room and flatten the open routine",
+     "date": "2026-12-22"
+    },
+    {
+     "kind": "commit",
+     "title": "Redesign Today, Train, Body and Settings; fix scroll and data bugs",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "name": "healthtracker",
+   "url": "https://github.com/kevinyyin/healthtracker",
+   "description": "Personal health dashboard that computes recovery, strain, sleep and VO2max scores from Google Health API data.",
+   "language": "TypeScript",
+   "commits": 1,
    "merged": 1,
    "last_active": "2026-11-25",
    "highlights": [
@@ -29,10 +50,10 @@
    ]
   },
   {
-   "name": "healthtracker",
-   "url": "https://github.com/kevinyyin/healthtracker",
-   "description": "Personal health dashboard that computes recovery, strain, sleep and VO2max scores from Google Health API data.",
-   "language": "TypeScript",
+   "name": "Witness",
+   "url": "https://github.com/kevinyyin/Witness",
+   "description": "a pipeline that flags fake war footage and geolocates real clips using video and audio, so humans can review without burden or wasted time",
+   "language": "Python",
    "commits": 1,
    "merged": 1,
    "last_active": "2026-11-25",
@@ -109,22 +130,6 @@
      "kind": "commit",
      "title": "README: add demo links, team and role, headline results (#57)",
      "date": "2026-11-25"
-    }
-   ]
-  },
-  {
-   "name": "struum",
-   "url": "https://github.com/kevinyyin/struum",
-   "description": null,
-   "language": "JavaScript",
-   "commits": 1,
-   "merged": 0,
-   "last_active": "2026-11-21",
-   "highlights": [
-    {
-     "kind": "commit",
-     "title": "fix: a failed read can't wipe playlists, and other sites can't use the local server",
-     "date": "2026-11-21"
     }
    ]
   }
