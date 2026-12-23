@@ -1,10 +1,10 @@
 {
  "username": "kevinyyin",
- "fetched_at": "2026-12-22T13:55:18Z",
+ "fetched_at": "2026-12-23T13:40:59Z",
  "window_days": 30,
  "totals": {
-  "repos": 6,
-  "commits": 7
+  "repos": 7,
+  "commits": 12
  },
  "repos": [
   {
@@ -12,18 +12,39 @@
    "url": "https://github.com/kevinyyin/ackygym",
    "description": "Mobile-first gym tracker for a household or small group: sets, routines, PRs, streaks and body weight. React + Supabase.",
    "language": "JavaScript",
+   "commits": 5,
+   "merged": 2,
+   "last_active": "2026-12-23",
+   "highlights": [
+    {
+     "kind": "merged",
+     "title": "Keep workouts through offline starts; fix set logging and failed loads",
+     "date": "2026-12-23"
+    },
+    {
+     "kind": "merged",
+     "title": "Fix weight drift, failed loads and stale pages; tidy the remaining screens",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "name": "struum",
+   "url": "https://github.com/kevinyyin/struum",
+   "description": null,
+   "language": "JavaScript",
    "commits": 2,
    "merged": 0,
-   "last_active": "2026-12-22",
+   "last_active": "2026-12-23",
    "highlights": [
     {
      "kind": "commit",
-     "title": "Give the Train page more room and flatten the open routine",
-     "date": "2026-12-22"
+     "title": "feat: redesign every screen (\"Paint chips\"), and keep the screen on while a song plays",
+     "date": "2026-12-23"
     },
     {
      "kind": "commit",
-     "title": "Redesign Today, Train, Body and Settings; fix scroll and data bugs",
+     "title": "fix: playlists save in order, a song in progress survives a reload, and faster song making",
      "date": "2026-12-22"
     }
    ]
