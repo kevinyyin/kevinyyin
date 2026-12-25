@@ -1,10 +1,10 @@
 {
  "username": "kevinyyin",
- "fetched_at": "2026-12-24T13:46:23Z",
+ "fetched_at": "2026-12-25T13:39:57Z",
  "window_days": 30,
  "totals": {
   "repos": 7,
-  "commits": 12
+  "commits": 15
  },
  "repos": [
   {
@@ -12,9 +12,9 @@
    "url": "https://github.com/kevinyyin/ackygym",
    "description": "Mobile-first gym tracker for a household or small group: sets, routines, PRs, streaks and body weight. React + Supabase.",
    "language": "JavaScript",
-   "commits": 5,
+   "commits": 6,
    "merged": 2,
-   "last_active": "2026-12-23",
+   "last_active": "2026-12-24",
    "highlights": [
     {
      "kind": "merged",
@@ -33,19 +33,19 @@
    "url": "https://github.com/kevinyyin/struum",
    "description": null,
    "language": "JavaScript",
-   "commits": 2,
+   "commits": 4,
    "merged": 0,
-   "last_active": "2026-12-23",
+   "last_active": "2026-12-24",
    "highlights": [
     {
      "kind": "commit",
-     "title": "feat: redesign every screen (\"Paint chips\"), and keep the screen on while a song plays",
-     "date": "2026-12-23"
+     "title": "fix: stars light up with the singing, not just after it",
+     "date": "2026-12-24"
     },
     {
      "kind": "commit",
-     "title": "fix: playlists save in order, a song in progress survives a reload, and faster song making",
-     "date": "2026-12-22"
+     "title": "feat: one dark look with five themes, and a star view that lights a star for each sung word",
+     "date": "2026-12-24"
     }
    ]
   },

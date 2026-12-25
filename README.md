@@ -3,11 +3,11 @@
 
 <a href="https://www.linkedin.com/in/kevinyinkyy"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/banner-dark.svg"><img src="./profile/banner-light.svg" width="100%" alt="Kevin Yin. Building stuff. Cognitive science and entrepreneurship at Penn. LinkedIn: https://www.linkedin.com/in/kevinyinkyy"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg"><img src="./profile/streak-light.svg" width="100%" alt="22 day streak; 20 weeks in a row; 1,730 contributions in the last 12 months"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg"><img src="./profile/streak-light.svg" width="100%" alt="23 day streak; 20 weeks in a row; 1,734 contributions in the last 12 months"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/contributions-dark.svg"><img src="./profile/contributions-light.svg" width="100%" alt="1,729 contributions in the last six months"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/contributions-dark.svg"><img src="./profile/contributions-light.svg" width="100%" alt="1,733 contributions in the last six months"></picture>
 
-<a href="https://github.com/kevinyyin?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/recent-dark.svg"><img src="./profile/recent-light.svg" width="100%" alt="Recently: ackygym, struum, healthtracker. 12 commits in the last 30 days"></picture></a>
+<a href="https://github.com/kevinyyin?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/recent-dark.svg"><img src="./profile/recent-light.svg" width="100%" alt="Recently: ackygym, struum, healthtracker. 15 commits in the last 30 days"></picture></a>
 
 
 
